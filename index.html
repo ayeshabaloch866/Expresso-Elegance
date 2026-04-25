@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espresso & Elegance | Premium Coffee Bar</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader">
+        <h1 class="loader-text">Brewing Experience</h1>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container pb-2 pt-2">
+            <a class="navbar-brand text-uppercase brand-logo" href="#">AURA COFFEE</a>
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-4">
+                    <li class="nav-item"><a class="nav-link nav-hover active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link nav-hover" href="#about">Philosophy</a></li>
+                    <li class="nav-item"><a class="nav-link nav-hover" href="#menu">Our Selection</a></li>
+                    <li class="nav-item"><a class="nav-link nav-hover" href="#experience">The Experience</a></li>
+                    <li class="nav-item"><a class="nav-link nav-hover btn-reserve" href="#reserve">Reserve a Table</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline class="hero-bg">
+            <source src="https://www.pexels.com/download/video/27938940/" type="video/mp4">
+        </video>
+        <div class="container h-100 position-relative z-2">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 hero-content text-start">
+                    <p class="subtitle mb-2">Since 2026</p>
+                    <h1 class="display-1 hero-title mb-4">The Art of <br> <span class="accent-text">Perfect Pour</span>
+                    </h1>
+                    <p class="hero-desc mb-5 w-75">Experience ethically sourced, organically grown coffee crafted by
+                        masterpiece roasters in an ambiance of pure elegance.</p>
+                    <a href="#menu" class="btn btn-outline-light btn-lg c-btn me-3">Explore Menu</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About / Philosophy Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container py-5 my-5">
+            <div class="row align-items-center">
+                <div class="col-lg-5 position-relative about-img-wrapper mb-5 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Coffee Pouring" class="img-fluid about-img main-img" loading="lazy">
+                    <div class="img-accent-box"></div>
+                </div>
+                <div class="col-lg-6 offset-lg-1 about-text">
+                    <p class="subtitle-dark mb-2">Our Philosophy</p>
+                    <h2 class="display-4 text-dark-brown mb-4">Rooted in <br> <span class="accent-text">Tradition</span>
+                    </h2>
+                    <p class="desc-text mb-4">Every bean we serve is a testament to the dedication of generations of
+                        farmers. We extract the richest flavors using precision roasting and state-of-the-art Italian
+                        espresso machines.</p>
+                    <p class="desc-text mb-5">Step into a sanctuary where time slows down. Sip, savor, and surround
+                        yourself with the aroma of the world's most luxurious beans.</p>
+                    <a href="#about" class="btn-link">Discover our origins <span class="arrow">&rarr;</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Image Divider -->
+    <section class="parallax-section">
+        <div class="parallax-overlay"></div>
+        <!-- Falling Coffee Beans Video -->
+        <video autoplay loop muted playsinline class="parallax-bg" style="object-fit: cover;">
+            <source src="https://www.pexels.com/download/video/20767022/" type="video/mp4">
+        </video>
+        <div class="container h-100 z-2 position-relative">
+            <div class="row h-100 align-items-center justify-content-center text-center">
+                <div class="col-md-8 parallax-content">
+                    <h2 class="display-3 text-white mb-3">Symphony of Senses</h2>
+                    <p class="lead text-light">A curated environment where taste and aroma harmonize.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Our Selection -->
+    <section id="menu" class="menu-section py-5 bg-dark-brown text-beige">
+        <div class="container py-5 my-5">
+            <div class="text-center mb-5 menu-header">
+                <p class="subtitle text-beige mb-2">The Classics & Signatures</p>
+                <h2 class="display-4 mb-3">Our Selection</h2>
+            </div>
+
+            <div class="row g-5 mt-4">
+                <div class="col-md-6 menu-column">
+                    <h3 class="menu-category mb-4 text-center">Espresso Bar</h3>
+
+                    <div class="menu-item d-flex justify-content-between border-bottom pb-3 mb-4">
+                        <div>
+                            <h4 class="h5 mb-1">Aura Signature Espresso</h4>
+                            <p class="small text-muted-beige mb-0">Single origin, dark fruit notes, heavy crema</p>
+                        </div>
+                        <span class="price accent-text fs-5">$4.50</span>
+                    </div>
+
+                    <div class="menu-item d-flex justify-content-between border-bottom pb-3 mb-4">
+                        <div>
+                            <h4 class="h5 mb-1">Velvet Macchiato</h4>
+                            <p class="small text-muted-beige mb-0">Espresso stained with micro-foam</p>
+                        </div>
+                        <span class="price accent-text fs-5">$5.00</span>
+                    </div>
+
+                    <div class="menu-item d-flex justify-content-between border-bottom pb-3 mb-4">
+                        <div>
+                            <h4 class="h5 mb-1">Flat White Reserve</h4>
+                            <p class="small text-muted-beige mb-0">Double ristretto, silky steamed milk</p>
+                        </div>
+                        <span class="price accent-text fs-5">$5.50</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 menu-column">
+                    <h3 class="menu-category mb-4 text-center">Pour Over & Filter</h3>
+
+                    <div class="menu-item d-flex justify-content-between border-bottom pb-3 mb-4">
+                        <div>
+                            <h4 class="h5 mb-1">Ethiopian Yirgacheffe</h4>
+                            <p class="small text-muted-beige mb-0">Floral, bergamot, light body</p>
+                        </div>
+                        <span class="price accent-text fs-5">$6.50</span>
+                    </div>
+
+                    <div class="menu-item d-flex justify-content-between border-bottom pb-3 mb-4">
+                        <div>
+                            <h4 class="h5 mb-1">Colombian Geisha</h4>
+                            <p class="small text-muted-beige mb-0">Jasmine notes, sparkling acidity</p>
+                        </div>
+                        <span class="price accent-text fs-5">$8.00</span>
+                    </div>
+
+                    <div class="menu-item d-flex justify-content-between border-bottom pb-3 mb-4">
+                        <div>
+                            <h4 class="h5 mb-1">Cold Drip Tower</h4>
+                            <p class="small text-muted-beige mb-0">12-hour extraction, ultra-smooth</p>
+                        </div>
+                        <span class="price accent-text fs-5">$7.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Experience (Gallery & Videos) -->
+    <section id="experience" class="experience-section py-5">
+        <div class="container-fluid p-0">
+            <!-- Row 1: Interior -->
+            <div class="row g-0">
+                <div
+                    class="col-md-6 position-relative text-center d-flex align-items-center justify-content-center bg-beige py-5 exp-text-col">
+                    <div class="w-75 p-4">
+                        <h2 class="display-5 text-dark-brown mb-4 luxury-title">Elevated Surroundings</h2>
+                        <p class="text-dark-brown fs-5">Designed with dark woods, soft ambient lighting, and plush
+                            seating to give you the sanctuary you deserve.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 overflow-hidden exp-img-col">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Cafe Interior" class="img-fluid w-100 h-100 object-fit-cover zoom-img">
+                </div>
+            </div>
+            <!-- Row 2: Perfect Pour (Video) -->
+            <div class="row g-0 flex-md-row-reverse">
+                <div
+                    class="col-md-6 position-relative text-center d-flex align-items-center justify-content-center bg-dark py-5 exp-text-col text-beige">
+                    <div class="w-75 p-4">
+                        <h2 class="display-5 text-beige mb-4 luxury-title">The Perfect Pour</h2>
+                        <p class="fs-5 text-muted-beige">Watch the mesmerizing flow of rich crema as our baristas
+                            perform their liquid alchemy.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 overflow-hidden exp-img-col position-relative">
+                    <video autoplay loop muted playsinline class="w-100 h-100 object-fit-cover zoom-img"
+                        style="filter: brightness(0.85);">
+                        <source src="https://www.pexels.com/download/video/6204972/" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <!-- Row 3: Pastries -->
+            <div class="row g-0">
+                <div
+                    class="col-md-6 position-relative text-center d-flex align-items-center justify-content-center bg-dark-brown py-5 exp-text-col text-beige">
+                    <div class="w-75 p-4">
+                        <h2 class="display-5 mb-4 luxury-title">Master Pastries</h2>
+                        <p class="fs-5 text-muted-beige">Indulge in artisanal bakes crafted daily by our in-house
+                            French-trained pastry chefs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 overflow-hidden exp-img-col">
+                    <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Pastries" class="img-fluid w-100 h-100 object-fit-cover zoom-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Image Gallery -->
+    <!-- <section class="luxury-gallery py-5 bg-dark">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-4 text-beige luxury-title">The Coffeescape</h2>
+                <div class="luxury-divider mx-auto my-4"></div>
+            </div>
+            <div class="row g-4 gallery-grid">
+                <div class="col-md-4 gallery-item">
+                    <div class="gallery-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1442512595156-6662e08b2c4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Espresso Details" class="img-fluid w-100 root-img">
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <div class="gallery-img-wrapper">
+                        <video autoplay loop muted playsinline class="w-100 root-img">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-pouring-milk-into-a-cup-of-coffee-287-large.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <div class="gallery-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f5984c4ce868?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastry and Coffee" class="img-fluid w-100 root-img">
+                    </div>
+                </div>
+                 <div class="col-md-4 gallery-item">
+                    <div class="gallery-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1495474472207-464a8d9cbass?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coffee Aesthetic" onerror="this.src='https://images.unsplash.com/photo-1498804103079-a6351b050096?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'" class="img-fluid w-100 root-img">
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <div class="gallery-img-wrapper">
+                        <video autoplay loop muted playsinline class="w-100 root-img">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-coffee-beans-falling-into-a-pile-of-them-43091-large.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <div class="gallery-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Roasting Coffee" class="img-fluid w-100 root-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer / Reserve -->
+    <footer id="reserve" class="footer pt-5 pb-3 bg-deep">
+        <div class="container pt-5">
+            <div class="row mb-5 text-center text-md-start">
+                <div class="col-md-4 mb-4">
+                    <h3 class="navbar-brand text-uppercase accent-text fs-4 mb-4">AURA COFFEE</h3>
+                    <p class="text-muted-beige">The pinnacle of coffee culture, served with distinction.</p>
+                </div>
+                <div class="col-md-4 mb-4 text-beige">
+                    <h5 class="mb-4">Location</h5>
+                    <p class="text-muted-beige mb-1">123 Espresso Lane</p>
+                    <p class="text-muted-beige mb-1">Metropolis, NY 10001</p>
+                    <p class="text-muted-beige mt-3">Mon-Sun: 6am - 9pm</p>
+                </div>
+                <div class="col-md-4 mb-4 text-beige">
+                    <h5 class="mb-4">Connect</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="footer-link">Instagram</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Twitter</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Reservations</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row border-top border-secondary pt-4 mt-4 text-center">
+                <div class="col-12">
+                    <p class="small text-muted-beige">&copy; 2026 Aura Coffee Bar. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & Lenis Smooth Scroll Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
